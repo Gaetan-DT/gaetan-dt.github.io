@@ -58,7 +58,7 @@ synchroniser entre tes appareils.
   l'appareil et du cloud, mais garde ton compte, vide.
 - **Sans l'application** : écris à **gaetandetoffoli@gmail.com** depuis l'adresse e-mail de ton
   compte, avec l'objet « Supprimer mon compte Kakeru ». Nous supprimerons le compte et ses données
-  sous 30 jours.
+  sous 30 jours. Détails : [Supprimer ton compte](delete-account-fr).
 
 ## Données traitées par des services tiers
 
