@@ -18,8 +18,8 @@ Contact: **gaetandetoffoli@gmail.com**
 - If you create an account, your progress and a few settings are saved in the cloud so that you
   can find them on your other devices. You can delete them at any time.
 - The free version shows ads. Ads, usage statistics and crash reports use Google services.
-- In the EEA, the UK and Switzerland, no ad is requested before you answer the consent form, and
-  you can change your choice at any time.
+- In the EEA, the UK and Switzerland, no ad is requested before you answer the consent form, usage
+  statistics are collected only if you accept, and you can change your choice at any time.
 - Purchases are handled entirely by Google Play.
 
 ## What stays on your device
@@ -73,12 +73,16 @@ purchase in the app removes all ads.
 ### Consent (Google User Messaging Platform)
 
 In the EEA, the UK and Switzerland, a consent form appears before any ad is requested. It uses
-the IAB Transparency & Consent Framework. You can review or change your choices at any time in
-**Settings → Privacy choices**.
+the IAB Transparency & Consent Framework and also decides whether usage statistics are collected:
+they are collected only if you accept that information is stored and read on your device. You can
+review or change your choices at any time in **Settings → Privacy choices**; a change applies at
+once. The form is not shown to you if you made a purchase (there are no ads left to show): usage
+statistics then stay off unless you had already accepted them, or accept them there.
 
 ### Usage statistics (Google Analytics for Firebase)
 
-To understand how the app is used and improve it, we collect usage events: screens viewed, steps
+In the EEA, the UK and Switzerland, only with your consent (see above). To understand how the app
+is used and improve it, we collect usage events: screens viewed, steps
 of the introduction, lessons and reviews started, finished or abandoned (score and duration),
 kanji drawn and whether the drawing was accepted, drawing problems you report, settings you change,
 reminders shown and opened, opening the purchase screen, and starting, completing or cancelling a
@@ -118,10 +122,10 @@ only to answer you and improve the app.
 
 ## Legal bases (EEA, UK, Switzerland)
 
-- Ads: your consent, which you can withdraw at any time.
+- Ads and usage statistics: your consent, which you can withdraw at any time.
 - Account, cloud backup and purchases: performance of the contract with you.
-- Usage statistics, crash reports, remote settings and answers to your messages: our legitimate
-  interest in providing a working app and improving it.
+- Crash reports, remote settings and answers to your messages: our legitimate interest in providing
+  a working app and improving it.
 
 ## Where data is processed
 

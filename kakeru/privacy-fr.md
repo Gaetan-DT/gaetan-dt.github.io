@@ -20,7 +20,8 @@ Contact : **gaetandetoffoli@gmail.com**
 - La version gratuite affiche des publicités. Les publicités, les statistiques d'utilisation et les
   rapports de plantage utilisent des services de Google.
 - Dans l'EEE, au Royaume-Uni et en Suisse, aucune publicité n'est demandée avant ta réponse au
-  formulaire de consentement, et tu peux changer d'avis à tout moment.
+  formulaire de consentement, les statistiques d'utilisation ne sont collectées que si tu acceptes,
+  et tu peux changer d'avis à tout moment.
 - Les achats sont entièrement gérés par Google Play.
 
 ## Ce qui reste sur ton appareil
@@ -80,12 +81,18 @@ publicités.
 ### Consentement (Google User Messaging Platform)
 
 Dans l'EEE, au Royaume-Uni et en Suisse, un formulaire de consentement s'affiche avant toute demande
-de publicité. Il utilise le Transparency & Consent Framework de l'IAB. Tu peux revoir ou modifier
-tes choix à tout moment dans **Paramètres → Gérer mes choix de confidentialité**.
+de publicité. Il utilise le Transparency & Consent Framework de l'IAB et détermine aussi si les
+statistiques d'utilisation sont collectées : elles ne le sont que si tu acceptes que des
+informations soient enregistrées et lues sur ton appareil. Tu peux revoir ou modifier tes choix à
+tout moment dans **Paramètres → Gérer mes choix de confidentialité** ; un changement s'applique
+immédiatement. Le formulaire ne t'est pas présenté si tu as fait un achat (il n'y a plus de
+publicités à afficher) : les statistiques restent alors désactivées, sauf si tu les avais déjà
+acceptées ou si tu les acceptes à cet endroit.
 
 ### Statistiques d'utilisation (Google Analytics pour Firebase)
 
-Pour comprendre comment l'application est utilisée et l'améliorer, nous collectons des événements
+Dans l'EEE, au Royaume-Uni et en Suisse, uniquement avec ton consentement (voir ci-dessus). Pour
+comprendre comment l'application est utilisée et l'améliorer, nous collectons des événements
 d'utilisation : écrans consultés, étapes de l'introduction, leçons et révisions commencées,
 terminées ou abandonnées (score et durée), kanji tracés et acceptation ou non du tracé, problèmes de
 tracé que tu signales, paramètres modifiés, rappels affichés et ouverts, ouverture de l'écran
@@ -127,10 +134,10 @@ et améliorer l'application.
 
 ## Bases légales (EEE, Royaume-Uni, Suisse)
 
-- Publicités : ton consentement, que tu peux retirer à tout moment.
+- Publicités et statistiques d'utilisation : ton consentement, que tu peux retirer à tout moment.
 - Compte, sauvegarde dans le cloud et achats : exécution du contrat avec toi.
-- Statistiques d'utilisation, rapports de plantage, paramètres à distance et réponses à tes
-  messages : notre intérêt légitime à fournir une application qui fonctionne et à l'améliorer.
+- Rapports de plantage, paramètres à distance et réponses à tes messages : notre intérêt légitime à
+  fournir une application qui fonctionne et à l'améliorer.
 
 ## Où les données sont traitées
 
