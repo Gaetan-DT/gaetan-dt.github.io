@@ -54,7 +54,7 @@ We use this data only to sign you in, back up your progress and sync it between 
   the cloud, but keeps your account, empty.
 - **Without the app**: write to **gaetandetoffoli@gmail.com** from the email address of your
   account, with the subject "Delete my Kakeru account". We will delete the account and its data
-  within 30 days.
+  within 30 days. Details: [Delete your account](delete-account).
 
 ## Data handled by third-party services
 

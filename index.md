@@ -15,5 +15,6 @@ Learn to write Japanese hiragana and katakana.
 Learn to write Japanese kanji.
 
 - [Privacy policy](kakeru/privacy) · [Politique de confidentialité (français)](kakeru/privacy-fr)
+- [Delete your account](kakeru/delete-account) · [Supprimer ton compte (français)](kakeru/delete-account-fr)
 
 Contact: gaetandetoffoli@gmail.com
